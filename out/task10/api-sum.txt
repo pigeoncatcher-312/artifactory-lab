@@ -1,0 +1,5 @@
+$ curl -s -u admin:$ART_PASSWORD \
+  http://localhost:8081/artifactory/api/storage/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz \
+  | grep sha256
+    "sha256" : "7e403e1e7d9c0e63c53794bbb99469e52ea6a583dfa7bc7428a181fd862540c2"
+    "sha256" : "7e403e1e7d9c0e63c53794bbb99469e52ea6a583dfa7bc7428a181fd862540c2"

@@ -1,0 +1,4 @@
+$ cd ../task09-download
+echo "кусок мусора" >> myapp-1.0.0.tar.gz
+shasum -a 256 myapp-1.0.0.tar.gz
+c8dd182c1701c44c1aa5dc623fc15065e16cd880cdecdf8db8bb61cae99f6d56 *myapp-1.0.0.tar.gz

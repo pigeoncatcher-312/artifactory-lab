@@ -1,0 +1,23 @@
+$ curl -s -u admin:$ART_PASSWORD \
+  http://localhost:8081/artifactory/api/storage/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz
+{
+  "repo" : "myapp-local",
+  "path" : "/myapp/1.0.0/myapp-1.0.0.tar.gz",
+  "created" : "2026-12-08T00:43:06.402Z",
+  "createdBy" : "admin",
+  "lastModified" : "2026-12-08T00:43:06.402Z",
+  "modifiedBy" : "admin",
+  "lastUpdated" : "2026-12-08T00:43:06.456Z",
+  "downloadUri" : "http://localhost:8081/artifactory/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "205",
+  "checksums" : {
+    "sha1" : "6bdf3c8b73ee5bb221acd9d7d0b5a2a751ff855f",
+    "md5" : "4a7016c070fe5670dd766780361cad8c",
+    "sha256" : "7e403e1e7d9c0e63c53794bbb99469e52ea6a583dfa7bc7428a181fd862540c2"
+  },
+  "originalChecksums" : {
+    "sha256" : "7e403e1e7d9c0e63c53794bbb99469e52ea6a583dfa7bc7428a181fd862540c2"
+  },
+  "uri" : "http://localhost:8081/artifactory/api/storage/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz"
+}

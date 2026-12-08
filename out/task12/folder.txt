@@ -1,0 +1,19 @@
+$ curl -s -u admin:$ART_PASSWORD \
+  http://localhost:8081/artifactory/api/storage/myapp-local/myapp/
+{
+  "repo" : "myapp-local",
+  "path" : "/myapp",
+  "created" : "2026-12-08T00:43:06.431Z",
+  "createdBy" : "admin",
+  "lastModified" : "2026-12-08T00:43:06.431Z",
+  "modifiedBy" : "admin",
+  "lastUpdated" : "2026-12-08T00:43:06.431Z",
+  "children" : [ {
+    "uri" : "/1.0.0",
+    "folder" : true
+  }, {
+    "uri" : "/1.0.1",
+    "folder" : true
+  } ],
+  "uri" : "http://localhost:8081/artifactory/api/storage/myapp-local/myapp"
+}

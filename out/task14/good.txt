@@ -1,0 +1,24 @@
+$ chmod +x checked-upload.sh
+./checked-upload.sh
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    948   0    731 100    217  19357   5746                              0100    948   0    731 100    217  19324   5736                              0100    948   0    731 100    217  19301   5729                              0
+{
+  "repo" : "myapp-local",
+  "path" : "/myapp/1.0.1-checked/myapp-1.0.1.tar.gz",
+  "created" : "2026-12-08T00:43:54.972Z",
+  "createdBy" : "admin",
+  "downloadUri" : "http://localhost:8081/artifactory/myapp-local/myapp/1.0.1-checked/myapp-1.0.1.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "217",
+  "checksums" : {
+    "sha1" : "50ee9d1e6f0d506977cda4c3341f4354852153a2",
+    "md5" : "55a6c9e300773fc40412927d5a26043a",
+    "sha256" : "04e8e1bdcaffe205f01f7d7da1aaab5a5ff36aff984f38591bca10a4825c1daf"
+  },
+  "originalChecksums" : {
+    "sha256" : "04e8e1bdcaffe205f01f7d7da1aaab5a5ff36aff984f38591bca10a4825c1daf"
+  },
+  "uri" : "http://localhost:8081/artifactory/myapp-local/myapp/1.0.1-checked/myapp-1.0.1.tar.gz"
+}
+HTTP code: 201

@@ -1,0 +1,24 @@
+$ curl -s -u admin:$ART_PASSWORD -X POST \
+  -H "Content-Type: text/plain" \
+  -d 'items.find({"repo": "myapp-local", "path": {"$match": "myapp/1.0.0*"}})' \
+  http://localhost:8081/artifactory/api/search/aql
+
+{
+"results" : [ {
+  "repo" : "myapp-local",
+  "path" : "myapp/1.0.0",
+  "name" : "myapp-1.0.0.tar.gz",
+  "type" : "file",
+  "size" : 205,
+  "created" : "2026-12-08T00:43:06.402Z",
+  "created_by" : "admin",
+  "modified" : "2026-12-08T00:43:06.402Z",
+  "modified_by" : "admin",
+  "updated" : "2026-12-08T00:43:06.456Z"
+} ],
+"range" : {
+  "start_pos" : 0,
+  "end_pos" : 1,
+  "total" : 1
+}
+}

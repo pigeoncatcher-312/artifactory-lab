@@ -16,7 +16,7 @@ services:
     restart: unless-stopped
 
   artifactory:
-    image: releases-docker.jfrog.io/jfrog/artifactory-oss:latest
+    image: releases-docker.jfrog.io/jfrog/artifactory-oss:7.161.26   # закреплено вместо latest
     container_name: artifactory
     depends_on:
       postgres:

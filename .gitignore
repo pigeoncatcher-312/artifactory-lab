@@ -1,4 +1,9 @@
-.DS_Store
-myapp/
-deploy/
+.env
+.venv/
+__pycache__/
 *.tar.gz
+*.jar
+deploy/
+test.txt
+ui/error-*.png
+docker-compose.override.yml

@@ -1,0 +1,4 @@
+$ mkdir myapp
+echo "print('hello from myapp')" > myapp/main.py
+echo "1.0.0" > myapp/VERSION
+tar -czf myapp-1.0.0.tar.gz -C myapp .

@@ -1,0 +1,2 @@
+$ ls -la myapp-1.0.0.tar.gz
+-rw-r--r-- 1 alimu 197609 205 Dec  8 03:43 myapp-1.0.0.tar.gz

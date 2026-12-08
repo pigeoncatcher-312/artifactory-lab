@@ -1,0 +1,4 @@
+$ tar -tzf myapp-1.0.0.tar.gz
+./
+./main.py
+./VERSION

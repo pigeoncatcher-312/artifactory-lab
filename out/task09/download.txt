@@ -1,0 +1,5 @@
+$ curl -u admin:$ART_PASSWORD -O \
+  http://localhost:8081/artifactory/myapp-local/myapp/1.0.0/myapp-1.0.0.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    205 100    205   0      0   4034      0                              0100    205 100    205   0      0   4030      0                              0100    205 100    205   0      0   4026      0                              0

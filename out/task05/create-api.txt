@@ -1,0 +1,13 @@
+$ curl -u admin:$ART_PASSWORD -X PUT \
+  -H "Content-Type: application/json" \
+  -d '{"rclass": "local", "packageType": "generic"}' \
+  http://localhost:8081/artifactory/api/repositories/test-api-local
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    312   0    267 100     45  21279   3586                              0100    312   0    267 100     45  21178   3569                              0100    312   0    267 100     45  21091   3554                              0
+{
+  "errors" : [ {
+    "status" : 400,
+    "message" : "This REST API is available only in Artifactory Pro (see: jfrog.com/artifactory/features). If you are already running Artifactory Pro please make sure your server is activated with a valid license key.\n"
+  } ]
+}

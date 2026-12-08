@@ -1,0 +1,6 @@
+[project]
+name = "artifactory-lab-ui"
+version = "0.1.0"
+description = "Шаги интерфейса Artifactory OSS для лабораторной работы"
+requires-python = ">=3.12"
+dependencies = ["playwright>=1.48"]

@@ -1,0 +1,2 @@
+$ docker version --format 'Client: {{.Client.Version}}  Server: {{.Server.Version}}'
+Client: 29.9.2  Server: 29.9.2

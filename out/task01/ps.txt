@@ -1,0 +1,4 @@
+$ docker compose ps
+NAME                        IMAGE                                                     COMMAND                  SERVICE       CREATED         STATUS                                     PORTS
+alab-artifactory            releases-docker.jfrog.io/jfrog/artifactory-oss:7.161.26   "/usr/local/bin/fips…"   artifactory   7 seconds ago   Up Less than a second (health: starting)   0.0.0.0:8081-8082->8081-8082/tcp, [::]:8081-8082->8081-8082/tcp
+alab-artifactory-postgres   postgres:16-alpine                                        "docker-entrypoint.s…"   postgres      7 seconds ago   Up 6 seconds (healthy)                     5432/tcp

@@ -1,0 +1,2 @@
+$ curl -o /dev/null -s -w "%{http_code}\n" http://localhost:8082/ui/
+200

@@ -1,0 +1,10 @@
+$ shasum -a 256 promo.tar.gz
+for r in myapp-dev-local myapp-prod-local; do
+  echo "$r: $(curl -s -u admin:$ART_PASSWORD \
+    http://localhost:8081/artifactory/api/storage/$r/myapp/1.2.0/myapp-1.2.0.tar.gz \
+    | grep sha256 | sort -u | cut -d"\"" -f4)"
+done
+rm -f promo.tar.gz
+0d12a088fc5857bfb535ecc779fb92794c96d50be471a8700c2458900b086d9f *promo.tar.gz
+myapp-dev-local: 0d12a088fc5857bfb535ecc779fb92794c96d50be471a8700c2458900b086d9f
+myapp-prod-local: 0d12a088fc5857bfb535ecc779fb92794c96d50be471a8700c2458900b086d9f

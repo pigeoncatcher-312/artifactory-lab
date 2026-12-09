@@ -1,0 +1,4 @@
+$ cd ../task06-build-app
+echo "print('hello from myapp v1.2.0')" > myapp/main.py
+echo "1.2.0" > myapp/VERSION
+tar -czf myapp-1.2.0.tar.gz -C myapp .

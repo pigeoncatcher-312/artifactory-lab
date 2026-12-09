@@ -1,0 +1,25 @@
+$ curl -s -u admin:$ART_PASSWORD -o promo.tar.gz \
+  http://localhost:8081/artifactory/myapp-dev-local/myapp/1.2.0/myapp-1.2.0.tar.gz
+curl -u admin:$ART_PASSWORD -T promo.tar.gz \
+  http://localhost:8081/artifactory/myapp-prod-local/myapp/1.2.0/myapp-1.2.0.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    937   0    722 100    215  49731  14809                              0100    937   0    722 100    215  49424  14717                              0100    937   0    722 100    215  49253  14666                              0
+{
+  "repo" : "myapp-prod-local",
+  "path" : "/myapp/1.2.0/myapp-1.2.0.tar.gz",
+  "created" : "2026-12-09T07:47:54.167Z",
+  "createdBy" : "admin",
+  "downloadUri" : "http://localhost:8081/artifactory/myapp-prod-local/myapp/1.2.0/myapp-1.2.0.tar.gz",
+  "mimeType" : "application/x-gzip",
+  "size" : "215",
+  "checksums" : {
+    "sha1" : "a196e9d0b305268265ea9d3bed2d7f34011404da",
+    "md5" : "a856106dca6699d0d0bd24dffc94edde",
+    "sha256" : "0d12a088fc5857bfb535ecc779fb92794c96d50be471a8700c2458900b086d9f"
+  },
+  "originalChecksums" : {
+    "sha256" : "0d12a088fc5857bfb535ecc779fb92794c96d50be471a8700c2458900b086d9f"
+  },
+  "uri" : "http://localhost:8081/artifactory/myapp-prod-local/myapp/1.2.0/myapp-1.2.0.tar.gz"
+}

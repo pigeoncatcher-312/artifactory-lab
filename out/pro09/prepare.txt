@@ -1,0 +1,2 @@
+$ echo "print('hello from myapp v1.3.0')" > ../pro02-publish/myapp/main.py
+echo "1.3.0" > ../pro02-publish/myapp/VERSION

@@ -1,0 +1,3 @@
+$ chmod +x publish.sh
+./publish.sh 1.1.0
+Опубликовано: myapp-local/myapp/1.1.0/myapp-1.1.0.tar.gz

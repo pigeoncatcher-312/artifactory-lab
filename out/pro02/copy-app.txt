@@ -1,0 +1,5 @@
+$ cp -r ../task06-build-app/myapp .
+echo "1.1.0" > myapp/VERSION
+ls myapp
+VERSION
+main.py

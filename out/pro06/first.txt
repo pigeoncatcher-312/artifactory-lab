@@ -1,0 +1,6 @@
+$ time curl -s -u admin:$ART_PASSWORD -o /dev/null \
+  http://localhost:8081/artifactory/maven-central/junit/junit/4.13.2/junit-4.13.2.jar
+
+real	0m0.906s
+user	0m0.000s
+sys	0m0.015s

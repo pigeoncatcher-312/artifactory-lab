@@ -1,0 +1,5 @@
+$ curl -s -u admin:$ART_PASSWORD \
+  http://localhost:8081/artifactory/api/storage/myapp-local/myapp/ | grep uri
+    "uri" : "/1.0.3",
+    "uri" : "/1.0.4",
+  "uri" : "http://localhost:8081/artifactory/api/storage/myapp-local/myapp"

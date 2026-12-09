@@ -1,0 +1,11 @@
+$ cd ../task06-build-app
+for v in 1.0.2 1.0.3 1.0.4; do
+  echo "print('hello from myapp v$v')" > myapp/main.py
+  echo "$v" > myapp/VERSION
+  tar -czf myapp-$v.tar.gz -C myapp .
+  curl -s -o /dev/null -w "$v: HTTP %{http_code}\n" -u admin:$ART_PASSWORD -T myapp-$v.tar.gz \
+    http://localhost:8081/artifactory/myapp-local/myapp/$v/myapp-$v.tar.gz
+done
+1.0.2: HTTP 201
+1.0.3: HTTP 201
+1.0.4: HTTP 201

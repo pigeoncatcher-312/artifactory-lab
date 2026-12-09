@@ -1,0 +1,4 @@
+$ cd ../pro02-publish
+echo "1.2.0" > myapp/VERSION
+./publish.sh 1.2.0
+Опубликовано: myapp-local/myapp/1.2.0/myapp-1.2.0.tar.gz

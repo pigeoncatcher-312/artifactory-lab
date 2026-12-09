@@ -1,0 +1,2 @@
+$ grep -n "ART_PASSWORD" ../pro02-publish/publish.sh
+7:PASSWORD="${ART_PASSWORD:?Задайте переменную ART_PASSWORD}"

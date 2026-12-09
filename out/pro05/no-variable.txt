@@ -1,0 +1,6 @@
+$ cd ../pro02-publish
+env -u ART_PASSWORD ./publish.sh 1.2.0
+./publish.sh: line 7: ART_PASSWORD: Задайте переменную ART_PASSWORD
+
+$ echo $?
+1

@@ -1,0 +1,8 @@
+$ cat > ~/.netrc <<EOF
+machine localhost
+login admin
+password $ART_PASSWORD
+EOF
+chmod 600 ~/.netrc
+ls -l ~/.netrc
+-rw-r--r-- 1 alimu 197609 62 Dec  9 10:46 /c/Users/alimu/.netrc

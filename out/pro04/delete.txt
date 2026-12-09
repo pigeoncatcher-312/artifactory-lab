@@ -1,0 +1,13 @@
+$ curl -u developer:$DEV_PASSWORD -X DELETE \
+  -w "\nHTTP code: %{http_code}\n" \
+  http://localhost:8081/artifactory/myapp-local/developer-test/test.txt
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100    235   0    235   0      0  29120      0                              0100    235   0    235   0      0  28923      0                              0100    235   0    235   0      0  28742      0                              0
+{
+  "errors" : [ {
+    "status" : 403,
+    "message" : "Artifact deletion error: Not enough permissions to delete/overwrite all artifacts under 'myapp-local/developer-test/test.txt' (user: 'developer' needs DELETE permission)."
+  } ]
+}
+HTTP code: 403

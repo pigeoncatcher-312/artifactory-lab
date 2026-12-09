@@ -1,0 +1,5 @@
+$ curl -s -u admin:$ART_PASSWORD -X DELETE \
+  -w "HTTP code: %{http_code}\n" \
+  http://localhost:8081/artifactory/myapp-local/developer-test/
+rm -f test.txt
+HTTP code: 204

@@ -1,0 +1,4 @@
+ДЗ1. JFrog Artifactory, задания task01–task15
+
+Репозиторий: https://github.com/pigeoncatcher-312/artifactory-lab
+Отчет: https://github.com/pigeoncatcher-312/artifactory-lab/blob/main/report.md (раздел «ДЗ1. Базовые задания»)

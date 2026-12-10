@@ -1,0 +1,4 @@
+ДЗ2. JFrog Artifactory, задания pro01–pro10
+
+Репозиторий: https://github.com/pigeoncatcher-312/artifactory-lab
+Отчет: https://github.com/pigeoncatcher-312/artifactory-lab/blob/main/report.md (раздел «ДЗ2. Задания pro»)

@@ -1,5 +1,18 @@
 # Лабораторная работа: JFrog Artifactory
 
+> **Выполненная работа.** Отчет: [report.md](report.md). ДЗ1 это task01–task15, ДЗ2 это pro01–pro10.
+>
+> Как повторить прогон (нужны Docker, Git Bash, `uv` и установленный Chrome):
+>
+> ```bash
+> cp .env.example .env              # вписать ART_PASSWORD и DEV_PASSWORD
+> ./run-basic.sh --fresh            # ДЗ1 на чистом стенде, вывод в out/task*
+> ./run-pro.sh                      # ДЗ2, вывод в out/pro*
+> ./build-report.sh                 # собрать report.md из report/*.md и out/
+> ```
+>
+> Шаги в интерфейсе (репозитории, пользователь, права) выполняет `ui/ui.py`, подробности в [ui/README.md](ui/README.md).
+
 **Что делаем:** поднимаем свой менеджер артефактов и учимся работать
 с ним из командной строки: публиковать, скачивать, проверять,
 автоматизировать.

@@ -53,4 +53,4 @@ fence() {  # блок кода
   done
 } > report.md.tmp
 mv report.md.tmp report.md
-echo "report.md собран: $(grep -c '^## ' report.md) разделов."
+echo "report.md собран: $(grep -c '^### ' report.md) разделов."
